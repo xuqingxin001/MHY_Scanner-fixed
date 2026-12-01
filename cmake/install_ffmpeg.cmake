@@ -1,10 +1,10 @@
-﻿# FFmpeg 依赖: 固定 BtbN autobuild tag(asset 永久存在), 避免 latest 重建窗口下载失败。
-# 历史事故: latest tag 在 autobuild 重建期间指向不稳定资源, file(DOWNLOAD) 静默失败,
-# 头文件缺失直到编译阶段才报 C1083(libavcodec/avcodec.h 找不到)。
+﻿# FFmpeg 依赖: 用 BtbN latest tag(asset 名固定), 避免固定 autobuild 旧包被清理后 404。
+# 历史事故: 固定 autobuild-2026-10-16 包在 BtbN 清理旧构建后返回 404, CI 下载失败;
+# latest 每次取当前最新构建, 重建窗口由下方3次重试兜底。
 # 现加 STATUS 检查 + 最多3次重试 + 失败 FATAL_ERROR 明确报错。
-set(FFMPEG_URL "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-16-13-04/ffmpeg-N-127579-g5cb9fcd211-win64-gpl-shared.zip")
+set(FFMPEG_URL "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl-shared.zip")
 set(FFMPEG_ARCHIVE "${CMAKE_BINARY_DIR}/ffmpeg.zip")
-set(FFMPEG_DIR "${CMAKE_BINARY_DIR}/ffmpeg-N-127579-g5cb9fcd211-win64-gpl-shared")
+set(FFMPEG_DIR "${CMAKE_BINARY_DIR}/ffmpeg-master-latest-win64-gpl-shared")
 
 if(NOT EXISTS ${FFMPEG_DIR})
 	message(STATUS "Downloading FFmpeg... ${FFMPEG_URL}")
