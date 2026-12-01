@@ -17,13 +17,13 @@
 - 表格化管理多账号，方便切换游戏账号。
  
 ## 目前可用的平台
-|   崩坏3    | 原神  | 星穹铁道 | 绝区零 |
-| :--------: | :---: | :------:| :----: |
-|    官服    | 官服  |   官服   |  官服  |
-| BiliBili |       |         |        |
+|   崩坏3    | 原神  | 星穹铁道 | 绝区零 | 星布谷地 |
+| :--------: | :---: | :------:| :----: | :----: |
+|    官服    | 官服  |   官服   |  官服  |  官服  |
+| BiliBili |       |         |        |        |
 
 ## 使用说明
-[点击Releases](https://github.com/Theresa-0328/MHY_Scanner/releases) 选择最新版本下载解压
+[点击Releases](https://github.com/xuqingxin001/MHY_Scanner-fixed/releases) 选择最新版本下载解压
 
 [点击下载安装Visual C++ 运行时库](https://aka.ms/vs/17/release/vc_redist.x64.exe)，详细解释查看[Microsoft官方文档](https://learn.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist?view=msvc-170)。
 
