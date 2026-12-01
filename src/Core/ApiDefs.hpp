@@ -103,6 +103,14 @@ constexpr auto qrcode_scan = base + compile_string{ "/combo/panda/qrcode/scan" }
 constexpr auto qrcode_confirm = base + compile_string{ "/combo/panda/qrcode/confirm" };
 }
 
+namespace hyg
+{
+// 星布谷地: 独立 SDK 域名, 业务前缀 hyg_cn
+constexpr compile_string sdk_base{ "https://hyg-sdk.mihoyo.com/hyg_cn" };
+constexpr auto qrcode_scan = sdk_base + compile_string{ "/combo/panda/qrcode/scan" };
+constexpr auto qrcode_confirm = sdk_base + compile_string{ "/combo/panda/qrcode/confirm" };
+}
+
 namespace takumi
 {
 constexpr compile_string base{ "https://api-takumi.mihoyo.com" };

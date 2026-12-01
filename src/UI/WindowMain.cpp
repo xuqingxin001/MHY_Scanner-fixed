@@ -378,6 +378,9 @@ void WindowMain::loginConfirmTip(const GameType gameType, bool b)
     case GameType::ZenlessZoneZero:
         info += "\n登录绝区零\n";
         break;
+    case GameType::HYG:
+        info += "\n登录星布谷地\n";
+        break;
     default:
         break;
     }

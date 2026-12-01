@@ -40,6 +40,11 @@ public:
              scanUrl = api::mhy::nap::qrcode_scan;
              confirmUrl = api::mhy::nap::qrcode_confirm;
          } },
+        { "hyg_cn", [this]() {
+             gameType = GameType::HYG;
+             scanUrl = api::mhy::hyg::qrcode_scan;
+             confirmUrl = api::mhy::hyg::qrcode_confirm;
+         } },
     };
 
     [[nodiscard]] bool setGameTypeByAppId(const std::string_view appId)
@@ -62,6 +67,11 @@ public:
         if (appId == "12")
         {
             setGameTypeByBizKey["nap_cn"]();
+            return true;
+        }
+        if (appId == "13")
+        {
+            setGameTypeByBizKey["hyg_cn"]();
             return true;
         }
         return false;
